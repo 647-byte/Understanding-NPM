@@ -1,0 +1,5 @@
+milk
+choclate
+cheese
+hamburger
+coffee
