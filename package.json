@@ -1,0 +1,17 @@
+{
+  "name": "ex1",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "ex1.js",
+  "scripts": {
+    "ex1": "node ex1.js",
+    "ex2": "node ex2.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "left-pad": "^1.3.0"
+  }
+}
