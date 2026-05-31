@@ -11,4 +11,5 @@ fs.readFile("products.txt", "utf8")
         })
     })
     .catch((err) => console.log(`error ${err.message}`));
-
+colors.setTheme({ newTheme: ['green', 'underline'], });
+console.log("hello world".newTheme);
